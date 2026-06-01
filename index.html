@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Egi Ikhwanul Afra</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#eef5ef;
+    color:#333;
+}
+
+/* NAVBAR */
+
+header{
+    width:90%;
+    margin:auto;
+    margin-top:20px;
+}
+
+.navbar{
+    background:white;
+    padding:20px 40px;
+    border-radius:50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#2E7D32;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#333;
+    margin:0 15px;
+    font-weight:500;
+}
+
+.nav-links a:hover{
+    color:#2E7D32;
+}
+
+/* HERO */
+
+.hero{
+    width:90%;
+    margin:20px auto;
+    height:650px;
+    border-radius:35px;
+    background:
+    linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.35)),
+    url("kampus Universitas Abulyatama.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    padding:60px;
+    color:white;
+}
+
+.hero-content{
+    max-width:600px;
+}
+
+.hero h1{
+    font-size:60px;
+    line-height:1.1;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:18px;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:#4CAF50;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:600;
+}
+
+/* PROFIL */
+
+.section{
+    width:90%;
+    margin:70px auto;
+}
+
+.section-title{
+    text-align:center;
+    font-size:38px;
+    color:#2E7D32;
+    margin-bottom:40px;
+}
+
+.profile-box{
+    display:flex;
+    gap:40px;
+    background:white;
+    border-radius:30px;
+    padding:40px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    align-items:center;
+}
+
+.profile-box img{
+    width:300px;
+    border-radius:20px;
+}
+
+.profile-text h3{
+    font-size:32px;
+    margin-bottom:15px;
+    color:#2E7D32;
+}
+
+/* ARTIKEL */
+
+.article-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.article-card{
+    background:white;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    transition:0.3s;
+}
+
+.article-card:hover{
+    transform:translateY(-10px);
+}
+
+.article-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.article-content{
+    padding:25px;
+}
+
+.article-content h3{
+    color:#2E7D32;
+    margin-bottom:10px;
+}
+
+/* GALERI */
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:20px;
+    transition:0.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+/* KONTAK */
+
+.contact-box{
+    background:white;
+    padding:40px;
+    border-radius:30px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.social{
+    margin-top:25px;
+}
+
+.social a{
+    text-decoration:none;
+    color:white;
+    background:#2E7D32;
+    padding:12px 25px;
+    border-radius:30px;
+    margin:5px;
+    display:inline-block;
+}
+
+/* FOOTER */
+
+footer{
+    margin-top:60px;
+    background:#2E7D32;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:40px;
+}
+
+.profile-box{
+    flex-direction:column;
+}
+
+.profile-box img{
+    width:100%;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<!-- HOME -->
+
+<header>
+
+<div class="navbar">
+
+<div class="logo">Universitas Abulyatama</div>
+
+<div class="nav-links">
+<a href="#home">Home</a>
+<a href="#profil">Profil</a>
+<a href="#artikel">Artikel</a>
+<a href="#galeri">Galeri</a>
+<a href="#kontak">Kontak</a>
+</div>
+
+</div>
+
+</header>
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<h1>Mahasiswa Budidaya Perairan Fakultas Perikanan Universitas Abulyatama</h1>
+
+<p>
+Selamat datang di website pribadi yang memuat informasi mengenai profil mahasiswa Budidaya Perairan,
+berbagai artikel tentang budidaya perairan, galeri kegiatan akademik, produk perikanan 
+serta akses ke kontak dan media sosial untuk menjalin komunikasi dan kolaborasi.
+</p>
+
+<a href="#profil" class="btn">Lihat Profil</a>
+
+</div>
+
+</section>
+
+<!-- PROFIL -->
+
+<section class="section" id="profil">
+
+<h2 class="section-title">Profil Mahasiswa</h2>
+
+<div class="profile-box">
+
+<div class="profile-text">
+
+<h3>Egi Ikhwanul Afra</h3>
+
+<p>
+Mahasiswa Program Studi Budidaya Perairan Fakultas Perikanan
+Universitas Abulyatama yang memiliki minat pada bidang bisnis E-commers,
+teknologi budidaya, serta pengelolaan kualitas air.
+</p>
+
+<br>
+
+<p><b>NIM :</b> 21160047</p>
+<p><b>Program Studi :</b> Budidaya Perairan</p>
+<p><b>Fakultas :</b> Perikanan</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ARTIKEL -->
+
+<section class="section" id="artikel">
+
+<h2 class="section-title">Artikel Perikanan</h2>
+
+<div class="article-container">
+
+<div class="article-card">
+
+<img src="WhatsApp.jpeg">
+
+<div class="article-content">
+
+<h3>Pengabdian Kepada Masyarakat</h3>
+
+<p>
+Pengabdian masyarakat di bidang perikanan merupakan salah satu bentuk penerapan ilmu pengetahuan dan teknologi
+yang bertujuan untuk meningkatkan pengetahuan, keterampilan, serta kapasitas masyarakat 
+dalam mengelola sumber daya perairan secara efektif dan berkelanjutan. 
+Kegiatan ini dilakukan melalui berbagai program edukasi, pelatihan, pendampingan, dan penyuluhan 
+yang disesuaikan dengan kebutuhan masyarakat, khususnya yang bergerak di sektor perikanan dan budidaya perairan.
+Melalui pengabdian masyarakat, diharapkan masyarakat dapat memahami teknik budidaya yang baik,
+pengelolaan kualitas air, pencegahan penyakit ikan, manajemen pakan, serta pemanfaatan sumber daya perairan
+secara bijaksana.
+</p>
+
+</div>
+
+</div>
+
+<div class="article-card">
+
+<img src="WhatsApp Image 2026-06-01 at 16.32.52.jpeg">
+
+<div class="article-content">
+
+<h3>Studi Tour</h3>
+
+<p>
+Studi tour merupakan kegiatan pembelajaran di luar lingkungan kampus yang bertujuan untuk memperluas wawasan,
+menambah pengalaman, serta meningkatkan pemahaman mahasiswa terhadap penerapan ilmu pengetahuan di lapangan.
+Melalui kegiatan ini, mahasiswa memperoleh kesempatan untuk mengamati secara langsung berbagai praktik,
+teknologi, dan sistem pengelolaan yang diterapkan pada instansi, perusahaan,
+maupun lembaga yang berkaitan dengan bidang keilmuan yang dipelajari.
+Pengalaman tersebut menjadi pelengkap pembelajaran teoritis yang diperoleh di dalam kelas
+sehingga mahasiswa dapat memahami hubungan antara konsep akademik dan praktik nyata.
+</p>
+
+</div>
+
+</div>
+
+<div class="article-card">
+
+<img src="WhatsApp Image 2026-06-01 at 16.32.51.jpeg">
+
+<div class="article-content">
+
+<h3>Badan Eksekutif Mahasiswa</h3>
+
+<p>
+Badan Eksekutif Mahasiswa (BEM) merupakan organisasi kemahasiswaan 
+yang berperan sebagai wadah pengembangan kepemimpinan, kreativitas, dan kemampuan berorganisasi bagi mahasiswa.
+Melalui berbagai program kerja dan kegiatan yang dilaksanakan,
+BEM berfungsi sebagai sarana untuk menyalurkan aspirasi mahasiswa, membangun kerja sama antaranggota,
+serta mendukung terciptanya lingkungan akademik yang aktif, inovatif, dan produktif.
+Organisasi ini juga menjadi jembatan komunikasi antara mahasiswa dengan pihak fakultas
+maupun universitas dalam menyampaikan gagasan dan kebutuhan mahasiswa.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- GALERI -->
+
+<section class="section" id="galeri">
+
+<h2 class="section-title">Galeri Kegiatan</h2>
+
+<div class="gallery">
+
+<img src="WhatsApp Image 2026-06-01 at 16.32.53.jpeg">
+
+<img src="WhatsApp Image 2026-06-01 at 16.33.03.jpeg">
+
+<img src="WhatsApp Image 2026-06-01 at 18.03.58.jpeg">
+
+<img src="WhatsApp Image 2026-06-01 at.jpeg">
+
+<img src="0.25.jpeg">
+
+<img src="8.20.22.jpeg">
+
+<img src="at 18.20.20.jpeg">
+
+<img src="t 18.20.24.jpeg">
+
+<img src="20.23.jpeg">
+
+<img src="21.jpeg">
+
+</div>
+
+</section>
+
+<!-- KONTAK -->
+
+<section class="section" id="kontak">
+
+<h2 class="section-title">Kontak & Media Sosial</h2>
+
+<div class="contact-box">
+
+<h3>Hubungi Saya</h3>
+
+<br>
+
+<p>Email : egiikhwanula@gmail.com</p>
+<p>WhatsApp : 0882 0154 23691</p>
+
+<div class="social">
+
+<a href="#">Instagram</a>
+<a href="#">Facebook</a>
+<a href="#">TikTok</a>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 Website Mahasiswa Budidaya Perairan
+Fakultas Perikanan Universitas Abulyatama
+</p>
+
+</footer>
+
+</body>
+</html>
